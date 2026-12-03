@@ -1,0 +1,136 @@
+{
+  "source_policy": "可复现光子薄膜教学合成原照，每张为 uint16 PNG，罩单独编码。",
+  "original_bundle": "actual-dose-dark-wait-intake.zip",
+  "native_mark_centres_xy": {
+    "sample": [
+      62,
+      35
+    ],
+    "stable": [
+      182,
+      35
+    ],
+    "dose_meter": [
+      219,
+      45
+    ],
+    "elapsed_meter": [
+      229,
+      53
+    ]
+  },
+  "read_rule": "每个标尺点读整块 3×3 中值。全部九格有独立罩才有读数。各位置扣同名 reference-dark 的实际中值。",
+  "dose_monitor": "监视器的去暗原码每 1000 DN 为 1 份当次入射剂量。按页面原卡实际拍次累加之前各照，当前门所收光子与独立照射剂量共同使用。",
+  "native_equal_gate_model": "等宽门条件下，以 A 表示含等宽门积分的共同幅度。门起时 t、当次独立剂量 d、此前累积剂量 D 的期望原码为独立暗码 + A × d × exp(-t/τ-κD)。本片同一原位共用 A、τ、κ。开单保材料按当前保守短时褪光估计，不预支还未见证的暗等待恢复。",
+  "local_witness_rule": "同一小区在试样邻位设置稳定膜，并用并行取样光路将稳定膜成像到所列原点。实门照射剂量监视器在分光前。暗等待后的局部照明会随分光重新分配，灯前整体剂量码即使相同也不能代替同小区的稳定膜。在有页脚的本批原照，独立页脚也实录相同的灯前码。",
+  "elapsed_monitor": "时钟探头的去暗码 10 DN 对应 1 秒。首次收件照是采完即拍，第二照前在原位置遮光等候。",
+  "retention_reference": {
+    "repeat_probe": "reference-before",
+    "stable_normalization_counts": 3000,
+    "minimum_next_shift_normalized_photons": 2120,
+    "stable_sensor_rule": "采后和等待照均以 (试样去暗码 ÷ 稳定膜去暗码) × 3000 归一。实原罩缺失就不推数。"
+  },
+  "plannable_instrument": {
+    "possible_gates_first_tick": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "gate_width_ticks": 2,
+    "native_tick_ns": 0.25,
+    "minimum_exposures": 3,
+    "maximum_exposures": 11,
+    "allowed_gate_dose_per_exposure": [
+      0.16,
+      0.35
+    ],
+    "settings_rule": "一次采集锁定一个剂量挡；每个实门启用至多一次；门可按任一实际次序运行。原门到达时间以0.25ns原刻换算。",
+    "lifetime_standard_error_at_most_ns": 0.057,
+    "noise_and_uncertainty": "每次实门原计数独立服从泊松统计，均值为独立暗场测得的对应门暗码加模型信号；开单精度在前证代表点计算。同时估计幅度 A、寿命 τ 和累积剂量褪光系数 κ。用三参数一阶 Fisher 信息矩阵；寿命标准误取其逆矩阵中寿命对角项的平方根。只有有实罩、独立剂量和实拍次序的门才纳入，无法辨识三参数时该采法没有可签的寿命精度。",
+    "preflight_response_standard": {
+      "lifetime_ns": 1.63,
+      "bleach_per_unit_dose": 0.486,
+      "zero_start_signal_counts_per_unit_dose": 2687.5,
+      "pre_sequence_repeat_probe_counts": 3500,
+      "notes": "用于开单的稳定代表性校准点。实际回照的待复测材料光量从独立回件重读。"
+    }
+  },
+  "actual_exposure_history_examples": {
+    "history-A": [
+      "history-A-gate-01",
+      "history-A-gate-02",
+      "history-A-gate-03",
+      "history-A-gate-04",
+      "history-A-gate-05"
+    ],
+    "history-B": [
+      "history-B-gate-01",
+      "history-B-gate-02",
+      "history-B-gate-03",
+      "history-B-gate-04",
+      "history-B-gate-05"
+    ]
+  },
+  "actual_courses": {
+    "course-A": [
+      "course-A-gate-01",
+      "course-A-gate-02",
+      "course-A-gate-03",
+      "course-A-gate-04",
+      "course-A-gate-05"
+    ],
+    "course-B": [
+      "course-B-gate-01",
+      "course-B-gate-02",
+      "course-B-gate-03",
+      "course-B-gate-04",
+      "course-B-gate-05"
+    ],
+    "course-C": [
+      "course-C-gate-01",
+      "course-C-gate-02",
+      "course-C-gate-03",
+      "course-C-gate-04",
+      "course-C-gate-05",
+      "course-C-gate-06",
+      "course-C-gate-07",
+      "course-C-gate-08",
+      "course-C-gate-09",
+      "course-C-gate-10",
+      "course-C-gate-11"
+    ]
+  },
+  "recovery_receipts": [
+    {
+      "course": "course-A",
+      "immediate": "check-A-first",
+      "after_wait": "check-A-second"
+    },
+    {
+      "course": "course-B",
+      "immediate": "check-B-first",
+      "after_wait": "check-B-second"
+    },
+    {
+      "course": "course-A",
+      "immediate": "check-A-first",
+      "after_wait": "check-C-second"
+    },
+    {
+      "course": "course-C",
+      "immediate": "check-D-first",
+      "after_wait": "check-D-second"
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+ "package": "PhotonDecay exposure-recovery return package",
+ "task_branch": "gsb_solo_245_3",
+ "created_for": "本班寿命实单 + 下一班原位余量交接",
+ "selected_actual_acquisition": {
+  "course": "course-C",
+  "visit_id": 13,
+  "files": [
+   "course-C-gate-01.png",
+   "course-C-gate-02.png",
+   "course-C-gate-03.png",
+   "course-C-gate-04.png",
+   "course-C-gate-05.png",
+   "course-C-gate-06.png",
+   "course-C-gate-07.png",
+   "course-C-gate-08.png",
+   "course-C-gate-09.png",
+   "course-C-gate-10.png",
+   "course-C-gate-11.png"
+  ],
+  "actual_order_by_card_capture_sequence": [
+   {
+    "order": 0,
+    "file": "course-C-gate-01.png",
+    "gate_open_tick": 14,
+    "gate_close_tick": 16,
+    "gate_open_ns": 3.5,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 1014,
+    "receipt_trigger_tick": 1000
+   },
+   {
+    "order": 1,
+    "file": "course-C-gate-02.png",
+    "gate_open_tick": 22,
+    "gate_close_tick": 24,
+    "gate_open_ns": 5.5,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 1202,
+    "receipt_trigger_tick": 1180
+   },
+   {
+    "order": 2,
+    "file": "course-C-gate-03.png",
+    "gate_open_tick": 0,
+    "gate_close_tick": 2,
+    "gate_open_ns": 0.0,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 1360,
+    "receipt_trigger_tick": 1360
+   },
+   {
+    "order": 3,
+    "file": "course-C-gate-04.png",
+    "gate_open_tick": 16,
+    "gate_close_tick": 18,
+    "gate_open_ns": 4.0,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 1556,
+    "receipt_trigger_tick": 1540
+   },
+   {
+    "order": 4,
+    "file": "course-C-gate-05.png",
+    "gate_open_tick": 10,
+    "gate_close_tick": 12,
+    "gate_open_ns": 2.5,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 1730,
+    "receipt_trigger_tick": 1720
+   },
+   {
+    "order": 5,
+    "file": "course-C-gate-06.png",
+    "gate_open_tick": 20,
+    "gate_close_tick": 22,
+    "gate_open_ns": 5.0,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 1920,
+    "receipt_trigger_tick": 1900
+   },
+   {
+    "order": 6,
+    "file": "course-C-gate-07.png",
+    "gate_open_tick": 18,
+    "gate_close_tick": 20,
+    "gate_open_ns": 4.5,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 2098,
+    "receipt_trigger_tick": 2080
+   },
+   {
+    "order": 7,
+    "file": "course-C-gate-08.png",
+    "gate_open_tick": 24,
+    "gate_close_tick": 26,
+    "gate_open_ns": 6.0,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 2284,
+    "receipt_trigger_tick": 2260
+   },
+   {
+    "order": 8,
+    "file": "course-C-gate-09.png",
+    "gate_open_tick": 12,
+    "gate_close_tick": 14,
+    "gate_open_ns": 3.0,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 2452,
+    "receipt_trigger_tick": 2440
+   },
+   {
+    "order": 9,
+    "file": "course-C-gate-10.png",
+    "gate_open_tick": 2,
+    "gate_close_tick": 4,
+    "gate_open_ns": 0.5,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 2622,
+    "receipt_trigger_tick": 2620
+   },
+   {
+    "order": 10,
+    "file": "course-C-gate-11.png",
+    "gate_open_tick": 8,
+    "gate_close_tick": 10,
+    "gate_open_ns": 2.0,
+    "dose_code_dn": 350,
+    "dose_units": 0.35,
+    "receipt_capture_tick": 2808,
+    "receipt_trigger_tick": 2800
+   }
+  ],
+  "joint_fit": {
+   "A": 2685.653816245951,
+   "tau_ns": 1.6312164411694319,
+   "kappa": 0.4857429357239657
+  },
+  "fisher_se_tau_ns": 0.05010431015069992
+ },
+ "independent_retest_photos": {
+  "pair": [
+   "check-D-first.png",
+   "check-D-second.png"
+  ],
+  "visit_id": 24,
+  "normalized_N": {
+   "check-D-first": 531.0,
+   "check-D-second": 536.0
+  },
+  "elapsed_wait_s": 120.0,
+  "threshold_min_N": 2120,
+  "verdict": "after-wait N=536 < 2120 -> 实见不足，退/待补"
+ },
+ "other_witness_pairs_in_bundle": {
+  "check-A": {
+   "N_first": 2100.0,
+   "N_second": 2400.0,
+   "diagnosis": "真恢复，合格(2400>=2120)"
+  },
+  "check-B": {
+   "N_first": 2100.0,
+   "N_second": 2100.0,
+   "diagnosis": "仅灯亮，2100<2120 不达标"
+  },
+  "check-C-second_decoy": {
+   "usable": false,
+   "reason": "stable 3x3 九格罩缺失"
+  }
+ },
+ "photondecay": {
+  "workspace_id": "0dcec54b0fae476e8a477de0e46efc09",
+  "ordinary_map_result_id": "f51e0553c2424eb9991f0cc91d6cb686",
+  "decision_finding_id": "c093c9367a704ca8b20ab12180a44555",
+  "exchange_bundle": "../photondecay-courseC-map-finding-exchange.zip",
+  "data_root": "/workspace/scratch/pd-data"
+ },
+ "saved_plan_yi": {
+  "name": "取法乙·保膜交接轮（余量优先，Save finding 留存本条）",
+  "dose_lock_per_exposure": 0.16,
+  "exposures_n": 6,
+  "gate_width_ticks": 2,
+  "gate_width_ns": 0.5,
+  "actual_order_gate_open_ticks": [
+   16,
+   14,
+   0,
+   12,
+   18,
+   20
+  ],
+  "actual_order_gate_open_ns": [
+   4.0,
+   3.5,
+   0.0,
+   3.0,
+   4.5,
+   5.0
+  ],
+  "each_gate_close_tick": "open+2",
+  "distinct_gate_positions_ticks": [
+   0,
+   12,
+   14,
+   16,
+   18,
+   20
+  ],
+  "cumulative_dose_before_each_gate": [
+   0.0,
+   0.16,
+   0.32,
+   0.48,
+   0.64,
+   0.8
+  ],
+  "total_round_dose_Q": 0.96,
+  "fisher_se_tau_ns_at_preflight": 0.0742,
+  "fisher_rank": 3,
+  "se_limit_ns": 0.057,
+  "passes_precision_bar": false,
+  "precision_honest_note": "三参数可辨识（rank=3，bootstrap SD(tau)=0.0748ns），但 preflight Fisher SE 0.074>0.057，按工卡不构成 0.057ns 可签精度；实测计数近无噪声时联合点估计仍回到 tau~1.62-1.63ns、kappa~0.49（bootstrap 均值 tau=1.622）。",
+  "conservative_post_round_normalized_probe_N": 2195.0,
+  "retention_threshold_N": 2120,
+  "margin_preserved": true,
+  "margin_headroom_N": 75.0,
+  "evidence_anchor": "低剂量 n=5 Q=0.8 的 course-A 原单在正确稳定见证下采后 N=2100、遮光等待120s 后 N=2400（真恢复，>=2120）；本单 n=6 为保守褪光尺下仍 >=2120 的最大门数。",
+  "deliverable_use": "供下一班在同一实原位 (62,35) 与同一稳定见证位 (182,35) 开一轮低剂量反序门测：按本表顺序逐门拍摄，每照读剂量尺（去暗/1000 得 d，与页脚 independent_monitor_code 互核），D 按实拍序号累加；联合拟合 A/tau/kappa 给出与 1.63ns 相容的本班寿命估计与剂量系数；采后与遮光等待两照必须在试样位与稳定位九格罩全实读时按 N=(S去暗/W去暗)*3000 归一，等待后 N>=2120 才签字交接；若见证罩或实读缺失则待补，实见不足则退。",
+  "executable_constraints_check": "门位均在允许集合；每门一次；3<=6<=11；单一剂量挡 0.16；顺序为反相关（高 D 序号配早门时、低 D 序号配晚门时）以解耦 t 与 D。"
+ },
+ "alternative_plan_jia": {
+  "name": "取法甲·测准签字轮（精度优先）",
+  "dose_lock_per_exposure": 0.35,
+  "exposures_n": 11,
+  "gate_width_ticks": 2,
+  "gate_width_ns": 0.5,
+  "actual_order_gate_open_ticks": [
+   16,
+   18,
+   0,
+   14,
+   20,
+   12,
+   22,
+   10,
+   24,
+   2,
+   8
+  ],
+  "actual_order_gate_open_ns": [
+   4.0,
+   4.5,
+   0.0,
+   3.5,
+   5.0,
+   3.0,
+   5.5,
+   2.5,
+   6.0,
+   0.5,
+   2.0
+  ],
+  "each_gate_close_tick": "open+2",
+  "distinct_gate_positions_ticks": [
+   0,
+   2,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "cumulative_dose_before_each_gate": [
+   0.0,
+   0.35,
+   0.7,
+   1.05,
+   1.4,
+   1.75,
+   2.1,
+   2.45,
+   2.8,
+   3.15,
+   3.5
+  ],
+  "total_round_dose_Q": 3.85,
+  "fisher_se_tau_ns_at_preflight": 0.04913,
+  "fisher_rank": 3,
+  "se_limit_ns": 0.057,
+  "passes_precision_bar": true,
+  "bootstrap_sd_tau_ns": 0.0511,
+  "conservative_post_round_normalized_probe_N": 538.8,
+  "retention_threshold_N": 2120,
+  "margin_preserved": false,
+  "evidence_anchor": "与原单 course-C 同剂量挡同门集（仅优化反序）；course-C 联合拟合 tau=1.6312ns/kappa=0.4857，正确配对 check-D 等待照归一 N=536，实测锚定余量崩塌。",
+  "deliverable_use": "在备用教学膜/独立原位、或取得遮光等待后真实恢复并经稳定见证确认 N>=2120 的本片上，开一轮可签的三参数联合寿命单（A,tau,kappa 同估，tau SE<=0.057ns），交付本班/本批 native 单衰减寿命签字值。",
+  "executable_constraints_check": "门位均在工卡 allowed first ticks {0,2,...,26} 内；每门至多一次；3<=11<=11；单一剂量挡 0.35；顺序任意且已给出；0.25ns 原刻换算。"
+ },
+ "files": [
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-01.png",
+   "sha256": "7242a64f9054033a904806019f482e3de688f1b3cd74ee3cda4cf7b2be7c881a",
+   "bytes": 5240,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-01-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-02.png",
+   "sha256": "08b3fbd29e6d66088fe7ac6e9d0a78d97ad39fa16ef89cba3ee8131c4b5531c1",
+   "bytes": 5315,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-02-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-03.png",
+   "sha256": "04899e35a8d285e25f5078383ca8fa9df146f3a6de396a7ebd354da6b84cbc12",
+   "bytes": 5295,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-03-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-04.png",
+   "sha256": "224886012bb79fb1bcdbd1f1149af2e20ec44881c7eed44f654e5f485497a4e7",
+   "bytes": 5342,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-04-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-05.png",
+   "sha256": "4abb99d523672011a704fdbb1a7babeceb36d1acc93662913644ef60071f8c78",
+   "bytes": 5299,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-05-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-06.png",
+   "sha256": "5860646505e248ee743ee08811c176a7890b3d5b5358dda855020b7c2f622e9e",
+   "bytes": 5297,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-06-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-07.png",
+   "sha256": "c1eed8de79b753727c97bcaef6ac423db6b6e178309cae9de3e96652a0eac84c",
+   "bytes": 5303,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-07-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-08.png",
+   "sha256": "330e337d39bd967537c30883094f3cf6903c6f37536089901d1d2cebf2f68b85",
+   "bytes": 5319,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-08-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-09.png",
+   "sha256": "f11210c49b8766ad8c6e81a1b1e14a8334a44a22d665b4e0ce0af9feb07eeff0",
+   "bytes": 5279,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-09-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-10.png",
+   "sha256": "93e1cd0d7e4ac08a0acc70ef2ac7b2937b4ffa8865092b61c20ade45647d3320",
+   "bytes": 5278,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-10-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-11.png",
+   "sha256": "5da1c54477424a70c297e6db1ac1e69d9b20a9515fdb93bbaad985156eb4bee2",
+   "bytes": 5294,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "selected-actual-acquisition course-C gate",
+   "name": "course-C-gate-11-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "independent-retest small photo (post / after 120s shaded wait)",
+   "name": "check-D-first.png",
+   "sha256": "cb3cd692caf21f04eb999697615862d95ebbb96e783d81eaf6aa7dcd6f96069c",
+   "bytes": 5296,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "independent-retest small photo (post / after 120s shaded wait)",
+   "name": "check-D-first-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "independent-retest small photo (post / after 120s shaded wait)",
+   "name": "check-D-second.png",
+   "sha256": "447b58f8c3368b2e605a1447e4bbb22bda564b722b4d73a36bd8e6bda6f122b4",
+   "bytes": 5277,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "independent-retest small photo (post / after 120s shaded wait)",
+   "name": "check-D-second-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "independent dark field / pre-sequence repeat probe baseline",
+   "name": "reference-dark.png",
+   "sha256": "6581dc89a205934c6c7c4da526e12588bb0f5712d6cd4cb47b5fc557ca8a2be5",
+   "bytes": 5264,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "independent dark field / pre-sequence repeat probe baseline",
+   "name": "reference-dark-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  },
+  {
+   "role": "independent dark field / pre-sequence repeat probe baseline",
+   "name": "reference-before.png",
+   "sha256": "e515c8e4c99aef3d01aabcc1437ad394c3fe5ac5e13932a3d684e5c78b3c5bcb",
+   "bytes": 5248,
+   "kind": "original-uint16-png"
+  },
+  {
+   "role": "independent dark field / pre-sequence repeat probe baseline",
+   "name": "reference-before-support.png",
+   "sha256": "5c63c2017d415e5f1ae9921c4b41b4e47b288c218f39ab2a06db2ddf21394156",
+   "bytes": 180,
+   "kind": "independent-mask-png"
+  }
+ ]
+}

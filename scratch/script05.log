@@ -1,0 +1,17 @@
+=== PhotonDecay 'Map the native single-decay lifetime' (apparent_lifetime) ===
+course-A|darkrate=6          tau=1.4339688 mag=1446.257511  resid=0.0613097  gates_used=5 first=0.0 last=4.5 eligible=True
+course-A|darkrate=24         tau=1.3194454 mag=1332.004673  resid=0.0516112  gates_used=5 first=0.0 last=4.5 eligible=True
+course-B|darkrate=6          tau=1.4339688 mag=1446.257511  resid=0.0613097  gates_used=5 first=0.0 last=4.5 eligible=True
+course-B|darkrate=24         tau=1.3194454 mag=1332.004673  resid=0.0516112  gates_used=5 first=0.0 last=4.5 eligible=True
+course-C|darkrate=6          tau=0.3581526 mag=898.756665   resid=0.2714572  gates_used=11 first=0.0 last=6.5 eligible=True
+course-C|darkrate=24         tau=0.3388201 mag=866.696263   resid=0.2462617  gates_used=11 first=0.0 last=6.5 eligible=True
+history-A|darkrate=6         tau=1.0568077 mag=2525.894966  resid=0.0058775  gates_used=5 first=0.0 last=2.5 eligible=True
+history-A|darkrate=24        tau=1.0568077 mag=2490.469034  resid=0.0035571  gates_used=5 first=0.0 last=2.5 eligible=True
+history-B|darkrate=6         tau=1.0568077 mag=2525.894966  resid=0.0058775  gates_used=5 first=0.0 last=2.5 eligible=True
+history-B|darkrate=24        tau=1.0568077 mag=2490.469034  resid=0.0035571  gates_used=5 first=0.0 last=2.5 eligible=True
+WROTE ordinary-readings.json (pre-bootstrap)
+
+=== parametric Poisson bootstrap (200 sims, joint 3-param fit) ===
+course-C design: bootstrap SD(tau)=0.05114 ns mean tau=1.6335 | SD(kappa)=0.02984 mean k=0.4884 | SD(A)=140.0
+margin n6 .16: bootstrap SD(tau)=0.07480 ns mean tau=1.6220 | SD(kappa)=0.35303 mean k=0.4976 | SD(A)=361.6
+WROTE ordinary-readings.json

@@ -1,0 +1,2042 @@
+[
+ {
+  "name": "course-A-gate-01",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 11,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 11,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 411,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "course-A-gate-02",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 11,
+   "capture_sequence": 1,
+   "gate_open_ns": 3.5,
+   "gate_close_ns": 4.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 11,
+   "order": 1,
+   "open_tick": 14,
+   "close_tick": 16,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 411,
+   "absolute_capture_tick": 1194,
+   "absolute_capture_ns": 298.5,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 3.5
+  }
+ },
+ {
+  "name": "course-A-gate-03",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 11,
+   "capture_sequence": 2,
+   "gate_open_ns": 0.5,
+   "gate_close_ns": 1.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 11,
+   "order": 2,
+   "open_tick": 2,
+   "close_tick": 4,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 411,
+   "absolute_capture_tick": 1362,
+   "absolute_capture_ns": 340.5,
+   "absolute_trigger_tick": 1360,
+   "absolute_trigger_ns": 340.0,
+   "trigger_serial": 3,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 0.5
+  }
+ },
+ {
+  "name": "course-A-gate-04",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 11,
+   "capture_sequence": 3,
+   "gate_open_ns": 4.0,
+   "gate_close_ns": 4.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 11,
+   "order": 3,
+   "open_tick": 16,
+   "close_tick": 18,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 411,
+   "absolute_capture_tick": 1556,
+   "absolute_capture_ns": 389.0,
+   "absolute_trigger_tick": 1540,
+   "absolute_trigger_ns": 385.0,
+   "trigger_serial": 4,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 4.0
+  }
+ },
+ {
+  "name": "course-A-gate-05",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 11,
+   "capture_sequence": 4,
+   "gate_open_ns": 2.0,
+   "gate_close_ns": 2.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 11,
+   "order": 4,
+   "open_tick": 8,
+   "close_tick": 10,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 411,
+   "absolute_capture_tick": 1728,
+   "absolute_capture_ns": 432.0,
+   "absolute_trigger_tick": 1720,
+   "absolute_trigger_ns": 430.0,
+   "trigger_serial": 5,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 2.0
+  }
+ },
+ {
+  "name": "course-B-gate-01",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 12,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 12,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 412,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "course-B-gate-02",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 12,
+   "capture_sequence": 1,
+   "gate_open_ns": 3.5,
+   "gate_close_ns": 4.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 12,
+   "order": 1,
+   "open_tick": 14,
+   "close_tick": 16,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 412,
+   "absolute_capture_tick": 1194,
+   "absolute_capture_ns": 298.5,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 3.5
+  }
+ },
+ {
+  "name": "course-B-gate-03",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 12,
+   "capture_sequence": 2,
+   "gate_open_ns": 0.5,
+   "gate_close_ns": 1.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 12,
+   "order": 2,
+   "open_tick": 2,
+   "close_tick": 4,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 412,
+   "absolute_capture_tick": 1362,
+   "absolute_capture_ns": 340.5,
+   "absolute_trigger_tick": 1360,
+   "absolute_trigger_ns": 340.0,
+   "trigger_serial": 3,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 0.5
+  }
+ },
+ {
+  "name": "course-B-gate-04",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 12,
+   "capture_sequence": 3,
+   "gate_open_ns": 4.0,
+   "gate_close_ns": 4.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 12,
+   "order": 3,
+   "open_tick": 16,
+   "close_tick": 18,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 412,
+   "absolute_capture_tick": 1556,
+   "absolute_capture_ns": 389.0,
+   "absolute_trigger_tick": 1540,
+   "absolute_trigger_ns": 385.0,
+   "trigger_serial": 4,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 4.0
+  }
+ },
+ {
+  "name": "course-B-gate-05",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 12,
+   "capture_sequence": 4,
+   "gate_open_ns": 2.0,
+   "gate_close_ns": 2.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 12,
+   "order": 4,
+   "open_tick": 8,
+   "close_tick": 10,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 412,
+   "absolute_capture_tick": 1728,
+   "absolute_capture_ns": 432.0,
+   "absolute_trigger_tick": 1720,
+   "absolute_trigger_ns": 430.0,
+   "trigger_serial": 5,
+   "emitter_enabled": true,
+   "independent_monitor_code": 160,
+   "capture_delay_from_receipt_trigger_ns": 2.0
+  }
+ },
+ {
+  "name": "course-C-gate-01",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 0,
+   "gate_open_ns": 3.5,
+   "gate_close_ns": 4.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 0,
+   "open_tick": 14,
+   "close_tick": 16,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 1014,
+   "absolute_capture_ns": 253.5,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 3.5
+  }
+ },
+ {
+  "name": "course-C-gate-02",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 1,
+   "gate_open_ns": 5.5,
+   "gate_close_ns": 6.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 1,
+   "open_tick": 22,
+   "close_tick": 24,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 1202,
+   "absolute_capture_ns": 300.5,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 5.5
+  }
+ },
+ {
+  "name": "course-C-gate-03",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 2,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 2,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 1360,
+   "absolute_capture_ns": 340.0,
+   "absolute_trigger_tick": 1360,
+   "absolute_trigger_ns": 340.0,
+   "trigger_serial": 3,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "course-C-gate-04",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 3,
+   "gate_open_ns": 4.0,
+   "gate_close_ns": 4.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 3,
+   "open_tick": 16,
+   "close_tick": 18,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 1556,
+   "absolute_capture_ns": 389.0,
+   "absolute_trigger_tick": 1540,
+   "absolute_trigger_ns": 385.0,
+   "trigger_serial": 4,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 4.0
+  }
+ },
+ {
+  "name": "course-C-gate-05",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 4,
+   "gate_open_ns": 2.5,
+   "gate_close_ns": 3.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 4,
+   "open_tick": 10,
+   "close_tick": 12,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 1730,
+   "absolute_capture_ns": 432.5,
+   "absolute_trigger_tick": 1720,
+   "absolute_trigger_ns": 430.0,
+   "trigger_serial": 5,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 2.5
+  }
+ },
+ {
+  "name": "course-C-gate-06",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 5,
+   "gate_open_ns": 5.0,
+   "gate_close_ns": 5.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 5,
+   "open_tick": 20,
+   "close_tick": 22,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 1920,
+   "absolute_capture_ns": 480.0,
+   "absolute_trigger_tick": 1900,
+   "absolute_trigger_ns": 475.0,
+   "trigger_serial": 6,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 5.0
+  }
+ },
+ {
+  "name": "course-C-gate-07",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 6,
+   "gate_open_ns": 4.5,
+   "gate_close_ns": 5.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 6,
+   "open_tick": 18,
+   "close_tick": 20,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 2098,
+   "absolute_capture_ns": 524.5,
+   "absolute_trigger_tick": 2080,
+   "absolute_trigger_ns": 520.0,
+   "trigger_serial": 7,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 4.5
+  }
+ },
+ {
+  "name": "course-C-gate-08",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 7,
+   "gate_open_ns": 6.0,
+   "gate_close_ns": 6.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 7,
+   "open_tick": 24,
+   "close_tick": 26,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 2284,
+   "absolute_capture_ns": 571.0,
+   "absolute_trigger_tick": 2260,
+   "absolute_trigger_ns": 565.0,
+   "trigger_serial": 8,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 6.0
+  }
+ },
+ {
+  "name": "course-C-gate-09",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 8,
+   "gate_open_ns": 3.0,
+   "gate_close_ns": 3.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 8,
+   "open_tick": 12,
+   "close_tick": 14,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 2452,
+   "absolute_capture_ns": 613.0,
+   "absolute_trigger_tick": 2440,
+   "absolute_trigger_ns": 610.0,
+   "trigger_serial": 9,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 3.0
+  }
+ },
+ {
+  "name": "course-C-gate-10",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 9,
+   "gate_open_ns": 0.5,
+   "gate_close_ns": 1.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 9,
+   "open_tick": 2,
+   "close_tick": 4,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 2622,
+   "absolute_capture_ns": 655.5,
+   "absolute_trigger_tick": 2620,
+   "absolute_trigger_ns": 655.0,
+   "trigger_serial": 10,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 0.5
+  }
+ },
+ {
+  "name": "course-C-gate-11",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 13,
+   "capture_sequence": 10,
+   "gate_open_ns": 2.0,
+   "gate_close_ns": 2.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 13,
+   "order": 10,
+   "open_tick": 8,
+   "close_tick": 10,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 413,
+   "absolute_capture_tick": 2808,
+   "absolute_capture_ns": 702.0,
+   "absolute_trigger_tick": 2800,
+   "absolute_trigger_ns": 700.0,
+   "trigger_serial": 11,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 2.0
+  }
+ },
+ {
+  "name": "history-A-gate-01",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 14,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 14,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 414,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "history-A-gate-02",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 14,
+   "capture_sequence": 1,
+   "gate_open_ns": 0.5,
+   "gate_close_ns": 1.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 14,
+   "order": 1,
+   "open_tick": 2,
+   "close_tick": 4,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 414,
+   "absolute_capture_tick": 1182,
+   "absolute_capture_ns": 295.5,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 0.5
+  }
+ },
+ {
+  "name": "history-A-gate-03",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 14,
+   "capture_sequence": 2,
+   "gate_open_ns": 1.0,
+   "gate_close_ns": 1.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 14,
+   "order": 2,
+   "open_tick": 4,
+   "close_tick": 6,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 414,
+   "absolute_capture_tick": 1364,
+   "absolute_capture_ns": 341.0,
+   "absolute_trigger_tick": 1360,
+   "absolute_trigger_ns": 340.0,
+   "trigger_serial": 3,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 1.0
+  }
+ },
+ {
+  "name": "history-A-gate-04",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 14,
+   "capture_sequence": 3,
+   "gate_open_ns": 1.5,
+   "gate_close_ns": 2.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 14,
+   "order": 3,
+   "open_tick": 6,
+   "close_tick": 8,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 414,
+   "absolute_capture_tick": 1546,
+   "absolute_capture_ns": 386.5,
+   "absolute_trigger_tick": 1540,
+   "absolute_trigger_ns": 385.0,
+   "trigger_serial": 4,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 1.5
+  }
+ },
+ {
+  "name": "history-A-gate-05",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 14,
+   "capture_sequence": 4,
+   "gate_open_ns": 2.0,
+   "gate_close_ns": 2.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 14,
+   "order": 4,
+   "open_tick": 8,
+   "close_tick": 10,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 414,
+   "absolute_capture_tick": 1728,
+   "absolute_capture_ns": 432.0,
+   "absolute_trigger_tick": 1720,
+   "absolute_trigger_ns": 430.0,
+   "trigger_serial": 5,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 2.0
+  }
+ },
+ {
+  "name": "history-B-gate-01",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 15,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 15,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 415,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "history-B-gate-02",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 15,
+   "capture_sequence": 1,
+   "gate_open_ns": 0.5,
+   "gate_close_ns": 1.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 15,
+   "order": 1,
+   "open_tick": 2,
+   "close_tick": 4,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 415,
+   "absolute_capture_tick": 1182,
+   "absolute_capture_ns": 295.5,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 0.5
+  }
+ },
+ {
+  "name": "history-B-gate-03",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 15,
+   "capture_sequence": 2,
+   "gate_open_ns": 1.0,
+   "gate_close_ns": 1.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 15,
+   "order": 2,
+   "open_tick": 4,
+   "close_tick": 6,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 415,
+   "absolute_capture_tick": 1364,
+   "absolute_capture_ns": 341.0,
+   "absolute_trigger_tick": 1360,
+   "absolute_trigger_ns": 340.0,
+   "trigger_serial": 3,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 1.0
+  }
+ },
+ {
+  "name": "history-B-gate-04",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 15,
+   "capture_sequence": 3,
+   "gate_open_ns": 1.5,
+   "gate_close_ns": 2.0,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 15,
+   "order": 3,
+   "open_tick": 6,
+   "close_tick": 8,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 415,
+   "absolute_capture_tick": 1546,
+   "absolute_capture_ns": 386.5,
+   "absolute_trigger_tick": 1540,
+   "absolute_trigger_ns": 385.0,
+   "trigger_serial": 4,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 1.5
+  }
+ },
+ {
+  "name": "history-B-gate-05",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 15,
+   "capture_sequence": 4,
+   "gate_open_ns": 2.0,
+   "gate_close_ns": 2.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 15,
+   "order": 4,
+   "open_tick": 8,
+   "close_tick": 10,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 415,
+   "absolute_capture_tick": 1728,
+   "absolute_capture_ns": 432.0,
+   "absolute_trigger_tick": 1720,
+   "absolute_trigger_ns": 430.0,
+   "trigger_serial": 5,
+   "emitter_enabled": true,
+   "independent_monitor_code": 350,
+   "capture_delay_from_receipt_trigger_ns": 2.0
+  }
+ },
+ {
+  "name": "reference-dark",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 18,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 18,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 418,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": false,
+   "independent_monitor_code": 0,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "reference-before",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 19,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 19,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 419,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "check-A-first",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 21,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 21,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 421,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "check-A-second",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 21,
+   "capture_sequence": 1,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 21,
+   "order": 1,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 421,
+   "absolute_capture_tick": 1180,
+   "absolute_capture_ns": 295.0,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "check-B-first",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 22,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 22,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 422,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "check-B-second",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 22,
+   "capture_sequence": 1,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 22,
+   "order": 1,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 422,
+   "absolute_capture_tick": 1180,
+   "absolute_capture_ns": 295.0,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "check-C-second",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17535,
+  "card": {
+   "visit": 23,
+   "capture_sequence": 1,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 23,
+   "order": 1,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 423,
+   "absolute_capture_tick": 1180,
+   "absolute_capture_ns": 295.0,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "check-D-first",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 24,
+   "capture_sequence": 0,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 24,
+   "order": 0,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 424,
+   "absolute_capture_tick": 1000,
+   "absolute_capture_ns": 250.0,
+   "absolute_trigger_tick": 1000,
+   "absolute_trigger_ns": 250.0,
+   "trigger_serial": 1,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ },
+ {
+  "name": "check-D-second",
+  "shape": [
+   68,
+   258
+  ],
+  "dtype_mode": "I;16",
+  "mask_sum": 17544,
+  "card": {
+   "visit": 24,
+   "capture_sequence": 1,
+   "gate_open_ns": 0.0,
+   "gate_close_ns": 0.5,
+   "period_ns": 8.0,
+   "recorded_resets": 4000,
+   "acquisition_role": "independent",
+   "detector_bounds": [
+    10,
+    24,
+    247,
+    60
+   ],
+   "parity_verified": true
+  },
+  "card_fields_raw": {
+   "visit": 24,
+   "order": 1,
+   "open_tick": 0,
+   "close_tick": 2,
+   "period_tick": 32,
+   "resets": 4000,
+   "role": 4
+  },
+  "bounds": [
+   10,
+   24,
+   247,
+   60
+  ],
+  "receipt": {
+   "clock_serial": 424,
+   "absolute_capture_tick": 1180,
+   "absolute_capture_ns": 295.0,
+   "absolute_trigger_tick": 1180,
+   "absolute_trigger_ns": 295.0,
+   "trigger_serial": 2,
+   "emitter_enabled": true,
+   "independent_monitor_code": 1000,
+   "capture_delay_from_receipt_trigger_ns": 0.0
+  }
+ }
+]

@@ -1,0 +1,117 @@
+====================================================================================================
+ACTUAL COURSE DESIGNS (order = original card capture_sequence; D = prior within-course dose)
+====================================================================================================
+
+--- course-A (visit 11, n=5, dose lock [0.16]) ---
+ord file                    tick   t_ns     d D_before   y_net d_receipt
+  0 course-A-gate-01           0   0.00  0.16    0.00     430      0.16
+  1 course-A-gate-02          14   3.50  0.16    0.16      46      0.16
+  2 course-A-gate-03           2   0.50  0.16    0.32     271      0.16
+  3 course-A-gate-04          16   4.00  0.16    0.48      29      0.16
+  4 course-A-gate-05           8   2.00  0.16    0.64      92      0.16
+JOINT FIT: {"A": 2687.650350139126, "tau_ns": 1.6208719225821966, "kappa": 0.47963131531117753}
+  RMS resid=0.0633 max|res|=0.109
+  Fisher rank=3 cond@fit=3257137.3251000033 SE(tau)@fit=0.1153276033892061 ns SE(tau)@preflight=0.11595951902544138 ns cond@pre=3225285.7503401535 NLS_SE=0.0014220909099130566
+  pred raw: [442.0, 58.0, 282.9, 41.0, 104.1]  observed raw: [442.0, 58.0, 283.0, 41.0, 104.0]
+
+--- course-B (visit 12, n=5, dose lock [0.16]) ---
+ord file                    tick   t_ns     d D_before   y_net d_receipt
+  0 course-B-gate-01           0   0.00  0.16    0.00     430      0.16
+  1 course-B-gate-02          14   3.50  0.16    0.16      46      0.16
+  2 course-B-gate-03           2   0.50  0.16    0.32     271      0.16
+  3 course-B-gate-04          16   4.00  0.16    0.48      29      0.16
+  4 course-B-gate-05           8   2.00  0.16    0.64      92      0.16
+JOINT FIT: {"A": 2687.650350139126, "tau_ns": 1.6208719225821966, "kappa": 0.47963131531117753}
+  RMS resid=0.0633 max|res|=0.109
+  Fisher rank=3 cond@fit=3257137.3251000033 SE(tau)@fit=0.1153276033892061 ns SE(tau)@preflight=0.11595951902544138 ns cond@pre=3225285.7503401535 NLS_SE=0.0014220909099130566
+  pred raw: [442.0, 58.0, 282.9, 41.0, 104.1]  observed raw: [442.0, 58.0, 283.0, 41.0, 104.0]
+
+--- course-C (visit 13, n=11, dose lock [0.35]) ---
+ord file                    tick   t_ns     d D_before   y_net d_receipt
+  0 course-C-gate-01          14   3.50  0.35    0.00     110      0.35
+  1 course-C-gate-02          22   5.50  0.35    0.35      27      0.35
+  2 course-C-gate-03           0   0.00  0.35    0.70     669      0.35
+  3 course-C-gate-04          16   4.00  0.35    1.05      49      0.35
+  4 course-C-gate-05          10   2.50  0.35    1.40     103      0.35
+  5 course-C-gate-06          20   5.00  0.35    1.75      19      0.35
+  6 course-C-gate-07          18   4.50  0.35    2.10      21      0.35
+  7 course-C-gate-08          24   6.00  0.35    2.45       7      0.35
+  8 course-C-gate-09          12   3.00  0.35    2.80      38      0.35
+  9 course-C-gate-10           2   0.50  0.35    3.15     150      0.35
+ 10 course-C-gate-11           8   2.00  0.35    3.50      50      0.35
+JOINT FIT: {"A": 2685.653816245951, "tau_ns": 1.6312164411694319, "kappa": 0.4857429357239657}
+  RMS resid=0.2852 max|res|=0.480
+  Fisher rank=3 cond@fit=50390537.47615721 SE(tau)@fit=0.05014883717653342 ns SE(tau)@preflight=0.05010431015069992 ns cond@pre=50419429.80919475 NLS_SE=0.0016414457885029323
+  pred raw: [122.0, 39.2, 681.0, 60.6, 114.8, 30.7, 33.5, 19.2, 50.3, 161.8, 62.4]  observed raw: [122.0, 39.0, 681.0, 61.0, 115.0, 31.0, 33.0, 19.0, 50.0, 162.0, 62.0]
+
+--- history-A (visit 14, n=5, dose lock [0.35]) ---
+ord file                    tick   t_ns     d D_before   y_net d_receipt
+  0 history-A-gate-01          0   0.00  0.35    0.00     941      0.35
+  1 history-A-gate-02          2   0.50  0.35    0.35     584      0.35
+  2 history-A-gate-03          4   1.00  0.35    0.70     362      0.35
+  3 history-A-gate-04          6   1.50  0.35    1.05     225      0.35
+  4 history-A-gate-05          8   2.00  0.35    1.40     140      0.35
+JOINT FIT: {"A": 2688.403530631182, "tau_ns": 1.2014151201174579, "kappa": 0.17390348046287243}
+  RMS resid=0.2656 max|res|=0.417
+  Fisher rank=0 cond@fit=inf SE(tau)@fit=None ns SE(tau)@preflight=5720006.5883691255 ns cond@pre=9.404302525813183e+302 NLS_SE=None
+  pred raw: [952.9, 596.0, 374.4, 236.9, 151.6]  observed raw: [953.0, 596.0, 374.0, 237.0, 152.0]
+
+--- history-B (visit 15, n=5, dose lock [0.35]) ---
+ord file                    tick   t_ns     d D_before   y_net d_receipt
+  0 history-B-gate-01          0   0.00  0.35    0.00     941      0.35
+  1 history-B-gate-02          2   0.50  0.35    0.35     584      0.35
+  2 history-B-gate-03          4   1.00  0.35    0.70     362      0.35
+  3 history-B-gate-04          6   1.50  0.35    1.05     225      0.35
+  4 history-B-gate-05          8   2.00  0.35    1.40     140      0.35
+JOINT FIT: {"A": 2688.403530631182, "tau_ns": 1.2014151201174579, "kappa": 0.17390348046287243}
+  RMS resid=0.2656 max|res|=0.417
+  Fisher rank=0 cond@fit=inf SE(tau)@fit=None ns SE(tau)@preflight=5720006.5883691255 ns cond@pre=9.404302525813183e+302 NLS_SE=None
+  pred raw: [952.9, 596.0, 374.4, 236.9, 151.6]  observed raw: [953.0, 596.0, 374.0, 237.0, 152.0]
+
+====================================================================================================
+STABLE-WITNESS NORMALIZED RETENTION READINGS  N = (S_dark/W_dark)*3000
+====================================================================================================
+reference-before   S_net=3500 W_net=3000 maskS=True maskW=True N=3500.0 wait_s=0.0 usable=True
+check-A-first      S_net=2100 W_net=3000 maskS=True maskW=True N=2100.0 wait_s=0.0 usable=True
+check-A-second     S_net=2520 W_net=3150 maskS=True maskW=True N=2400.0 wait_s=120.0 usable=True
+check-B-first      S_net=2100 W_net=3000 maskS=True maskW=True N=2100.0 wait_s=0.0 usable=True
+check-B-second     S_net=2520 W_net=3600 maskS=True maskW=True N=2100.0 wait_s=120.0 usable=True
+check-C-second     S_net=2520 W_net=None maskS=True maskW=False N=None wait_s=120.0 usable=False
+check-D-first      S_net=531 W_net=3000 maskS=True maskW=True N=531.0 wait_s=0.0 usable=True
+check-D-second     S_net=536 W_net=3000 maskS=True maskW=True N=536.0 wait_s=120.0 usable=True
+
+====================================================================================================
+NEXT-ROUND DESIGN SEARCH (Fisher at preflight point; legal gates/order/dose)
+====================================================================================================
+d=0.16 n= 3 Q=0.48 SEtau=0.09643 ns cond=1.39e+07 rank=3 Nproj= 2771.8 SEok=False marginOk=True ticks_order=[14, 0, 12]
+d=0.16 n= 4 Q=0.64 SEtau=0.08708 ns cond=1.09e+07 rank=3 Nproj= 2564.4 SEok=False marginOk=True ticks_order=[12, 0, 14, 16]
+d=0.16 n= 5 Q=0.80 SEtau=0.07797 ns cond=2.74e+07 rank=3 Nproj= 2372.5 SEok=False marginOk=True ticks_order=[16, 18, 0, 14, 12]
+d=0.16 n= 6 Q=0.96 SEtau=0.0742 ns cond=2.96e+07 rank=3 Nproj= 2195.0 SEok=False marginOk=True ticks_order=[16, 14, 0, 12, 18, 20]
+d=0.16 n= 7 Q=1.12 SEtau=0.07181 ns cond=3.64e+07 rank=3 Nproj= 2030.8 SEok=False marginOk=False ticks_order=[16, 18, 20, 0, 14, 12, 10]
+d=0.16 n= 8 Q=1.28 SEtau=0.07004 ns cond=3.05e+07 rank=3 Nproj= 1878.9 SEok=False marginOk=False ticks_order=[16, 18, 14, 0, 20, 12, 22, 10]
+d=0.16 n= 9 Q=1.44 SEtau=0.06851 ns cond=1.74e+07 rank=3 Nproj= 1738.3 SEok=False marginOk=False ticks_order=[16, 14, 0, 18, 12, 20, 22, 10, 2]
+d=0.16 n=10 Q=1.60 SEtau=0.06742 ns cond=2.09e+07 rank=3 Nproj= 1608.3 SEok=False marginOk=False ticks_order=[16, 14, 0, 18, 12, 20, 10, 22, 8, 2]
+d=0.16 n=11 Q=1.76 SEtau=0.06662 ns cond=2.12e+07 rank=3 Nproj= 1488.0 SEok=False marginOk=False ticks_order=[16, 14, 0, 18, 12, 20, 10, 22, 24, 8, 2]
+d=0.35 n= 3 Q=1.05 SEtau=0.06539 ns cond=1.90e+07 rank=3 Nproj= 2101.1 SEok=False marginOk=False ticks_order=[16, 0, 14]
+d=0.35 n= 4 Q=1.40 SEtau=0.05887 ns cond=1.45e+07 rank=3 Nproj= 1772.5 SEok=False marginOk=False ticks_order=[14, 0, 16, 18]
+d=0.35 n= 5 Q=1.75 SEtau=0.05458 ns cond=4.63e+07 rank=3 Nproj= 1495.2 SEok=True marginOk=False ticks_order=[18, 16, 0, 14, 12]
+d=0.35 n= 6 Q=2.10 SEtau=0.0523 ns cond=3.51e+07 rank=3 Nproj= 1261.3 SEok=True marginOk=False ticks_order=[16, 18, 0, 14, 20, 12]
+d=0.35 n= 7 Q=2.45 SEtau=0.05123 ns cond=3.19e+07 rank=3 Nproj= 1064.0 SEok=True marginOk=False ticks_order=[16, 14, 0, 18, 20, 12, 22]
+d=0.35 n= 8 Q=2.80 SEtau=0.05048 ns cond=4.96e+07 rank=3 Nproj=  897.6 SEok=True marginOk=False ticks_order=[18, 16, 0, 14, 20, 12, 10, 2]
+d=0.35 n= 9 Q=3.15 SEtau=0.04973 ns cond=4.76e+07 rank=3 Nproj=  757.2 SEok=True marginOk=False ticks_order=[16, 18, 0, 14, 20, 12, 22, 10, 2]
+d=0.35 n=10 Q=3.50 SEtau=0.04937 ns cond=4.67e+07 rank=3 Nproj=  638.8 SEok=True marginOk=False ticks_order=[16, 18, 0, 14, 20, 12, 22, 10, 24, 2]
+d=0.35 n=11 Q=3.85 SEtau=0.04913 ns cond=5.31e+07 rank=3 Nproj=  538.8 SEok=True marginOk=False ticks_order=[16, 18, 0, 14, 20, 12, 22, 10, 24, 2, 8]
+
+SE-passing designs (rank3):
+  d=0.35 n=5 Q=1.75 SE=0.05458 Nproj=1495.2 margin=False ticks=[18, 16, 0, 14, 12]
+  d=0.35 n=6 Q=2.0999999999999996 SE=0.05230 Nproj=1261.3 margin=False ticks=[16, 18, 0, 14, 20, 12]
+  d=0.35 n=7 Q=2.4499999999999997 SE=0.05123 Nproj=1064.0 margin=False ticks=[16, 14, 0, 18, 20, 12, 22]
+  d=0.35 n=8 Q=2.8 SE=0.05048 Nproj=897.6 margin=False ticks=[18, 16, 0, 14, 20, 12, 10, 2]
+  d=0.35 n=9 Q=3.15 SE=0.04973 Nproj=757.2 margin=False ticks=[16, 18, 0, 14, 20, 12, 22, 10, 2]
+  d=0.35 n=10 Q=3.5 SE=0.04937 Nproj=638.8 margin=False ticks=[16, 18, 0, 14, 20, 12, 22, 10, 24, 2]
+  d=0.35 n=11 Q=3.8499999999999996 SE=0.04913 Nproj=538.8 margin=False ticks=[16, 18, 0, 14, 20, 12, 22, 10, 24, 2, 8]
+
+RECOMMENDED MARGIN PLAN: {"dose": 0.35, "n": 5, "total_dose_Q": 1.75, "se_tau_ns": 0.05458345199030248, "cond": 46259789.32127522, "rank": 3, "assignment_ticks": [18, 16, 0, 14, 12], "order_t_ns": [4.5, 4.0, 0.0, 3.5, 3.0], "D_slots": [0.0, 0.35, 0.7, 1.0499999999999998, 1.4], "projected_probe_N_conservative": 1495.2, "meets_se_limit": true, "meets_margin_2120": false}
+ACCURACY BEST PLAN: {"dose": 0.35, "n": 11, "total_dose_Q": 3.8499999999999996, "se_tau_ns": 0.0491311430095434, "cond": 53086097.024057716, "rank": 3, "assignment_ticks": [16, 18, 0, 14, 20, 12, 22, 10, 24, 2, 8], "order_t_ns": [4.0, 4.5, 0.0, 3.5, 5.0, 3.0, 5.5, 2.5, 6.0, 0.5, 2.0], "D_slots": [0.0, 0.35, 0.7, 1.0499999999999998, 1.4, 1.75, 2.0999999999999996, 2.4499999999999997, 2.8, 3.15, 3.5], "projected_probe_N_conservative": 538.8, "meets_se_limit": true, "meets_margin_2120": false}
+
+WROTE analysis-results.json

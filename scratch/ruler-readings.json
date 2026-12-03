@@ -1,0 +1,1270 @@
+{
+ "dark": {
+  "sample": {
+   "median": 12.0,
+   "all_mask": true,
+   "mask_count": 9,
+   "vals": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "stable": {
+   "median": 12.0,
+   "all_mask": true,
+   "mask_count": 9,
+   "vals": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "dose_meter": {
+   "median": 12.0,
+   "all_mask": true,
+   "mask_count": 9,
+   "vals": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "elapsed_meter": {
+   "median": 12.0,
+   "all_mask": true,
+   "mask_count": 9,
+   "vals": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ]
+  }
+ },
+ "readings": {
+  "course-A-gate-01": {
+   "sample": {
+    "raw_med": 442.0,
+    "dark_med": 12.0,
+    "net": 430.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-A-gate-02": {
+   "sample": {
+    "raw_med": 58.0,
+    "dark_med": 12.0,
+    "net": 46.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-A-gate-03": {
+   "sample": {
+    "raw_med": 283.0,
+    "dark_med": 12.0,
+    "net": 271.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-A-gate-04": {
+   "sample": {
+    "raw_med": 41.0,
+    "dark_med": 12.0,
+    "net": 29.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-A-gate-05": {
+   "sample": {
+    "raw_med": 104.0,
+    "dark_med": 12.0,
+    "net": 92.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-B-gate-01": {
+   "sample": {
+    "raw_med": 442.0,
+    "dark_med": 12.0,
+    "net": 430.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-B-gate-02": {
+   "sample": {
+    "raw_med": 58.0,
+    "dark_med": 12.0,
+    "net": 46.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-B-gate-03": {
+   "sample": {
+    "raw_med": 283.0,
+    "dark_med": 12.0,
+    "net": 271.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-B-gate-04": {
+   "sample": {
+    "raw_med": 41.0,
+    "dark_med": 12.0,
+    "net": 29.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-B-gate-05": {
+   "sample": {
+    "raw_med": 104.0,
+    "dark_med": 12.0,
+    "net": 92.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 204.0,
+    "dark_med": 12.0,
+    "net": 192.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 172.0,
+    "dark_med": 12.0,
+    "net": 160.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-01": {
+   "sample": {
+    "raw_med": 122.0,
+    "dark_med": 12.0,
+    "net": 110.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-02": {
+   "sample": {
+    "raw_med": 39.0,
+    "dark_med": 12.0,
+    "net": 27.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-03": {
+   "sample": {
+    "raw_med": 681.0,
+    "dark_med": 12.0,
+    "net": 669.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-04": {
+   "sample": {
+    "raw_med": 61.0,
+    "dark_med": 12.0,
+    "net": 49.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-05": {
+   "sample": {
+    "raw_med": 115.0,
+    "dark_med": 12.0,
+    "net": 103.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-06": {
+   "sample": {
+    "raw_med": 31.0,
+    "dark_med": 12.0,
+    "net": 19.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-07": {
+   "sample": {
+    "raw_med": 33.0,
+    "dark_med": 12.0,
+    "net": 21.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-08": {
+   "sample": {
+    "raw_med": 19.0,
+    "dark_med": 12.0,
+    "net": 7.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-09": {
+   "sample": {
+    "raw_med": 50.0,
+    "dark_med": 12.0,
+    "net": 38.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-10": {
+   "sample": {
+    "raw_med": 162.0,
+    "dark_med": 12.0,
+    "net": 150.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "course-C-gate-11": {
+   "sample": {
+    "raw_med": 62.0,
+    "dark_med": 12.0,
+    "net": 50.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-A-gate-01": {
+   "sample": {
+    "raw_med": 953.0,
+    "dark_med": 12.0,
+    "net": 941.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-A-gate-02": {
+   "sample": {
+    "raw_med": 596.0,
+    "dark_med": 12.0,
+    "net": 584.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-A-gate-03": {
+   "sample": {
+    "raw_med": 374.0,
+    "dark_med": 12.0,
+    "net": 362.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-A-gate-04": {
+   "sample": {
+    "raw_med": 237.0,
+    "dark_med": 12.0,
+    "net": 225.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-A-gate-05": {
+   "sample": {
+    "raw_med": 152.0,
+    "dark_med": 12.0,
+    "net": 140.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-B-gate-01": {
+   "sample": {
+    "raw_med": 953.0,
+    "dark_med": 12.0,
+    "net": 941.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-B-gate-02": {
+   "sample": {
+    "raw_med": 596.0,
+    "dark_med": 12.0,
+    "net": 584.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-B-gate-03": {
+   "sample": {
+    "raw_med": 374.0,
+    "dark_med": 12.0,
+    "net": 362.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-B-gate-04": {
+   "sample": {
+    "raw_med": 237.0,
+    "dark_med": 12.0,
+    "net": 225.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "history-B-gate-05": {
+   "sample": {
+    "raw_med": 152.0,
+    "dark_med": 12.0,
+    "net": 140.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 432.0,
+    "dark_med": 12.0,
+    "net": 420.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 362.0,
+    "dark_med": 12.0,
+    "net": 350.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "reference-dark": {
+   "sample": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "reference-before": {
+   "sample": {
+    "raw_med": 3512.0,
+    "dark_med": 12.0,
+    "net": 3500.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3012.0,
+    "dark_med": 12.0,
+    "net": 3000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "check-A-first": {
+   "sample": {
+    "raw_med": 2112.0,
+    "dark_med": 12.0,
+    "net": 2100.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3012.0,
+    "dark_med": 12.0,
+    "net": 3000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "check-A-second": {
+   "sample": {
+    "raw_med": 2532.0,
+    "dark_med": 12.0,
+    "net": 2520.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3162.0,
+    "dark_med": 12.0,
+    "net": 3150.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 1212.0,
+    "dark_med": 12.0,
+    "net": 1200.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "check-B-first": {
+   "sample": {
+    "raw_med": 2112.0,
+    "dark_med": 12.0,
+    "net": 2100.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3012.0,
+    "dark_med": 12.0,
+    "net": 3000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "check-B-second": {
+   "sample": {
+    "raw_med": 2532.0,
+    "dark_med": 12.0,
+    "net": 2520.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3612.0,
+    "dark_med": 12.0,
+    "net": 3600.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 1212.0,
+    "dark_med": 12.0,
+    "net": 1200.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "check-C-second": {
+   "sample": {
+    "raw_med": 2532.0,
+    "dark_med": 12.0,
+    "net": 2520.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3162.0,
+    "dark_med": 12.0,
+    "net": null,
+    "all9": false,
+    "mask_n": 0
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 1212.0,
+    "dark_med": 12.0,
+    "net": 1200.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "check-D-first": {
+   "sample": {
+    "raw_med": 543.0,
+    "dark_med": 12.0,
+    "net": 531.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3012.0,
+    "dark_med": 12.0,
+    "net": 3000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 12.0,
+    "dark_med": 12.0,
+    "net": 0.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  },
+  "check-D-second": {
+   "sample": {
+    "raw_med": 548.0,
+    "dark_med": 12.0,
+    "net": 536.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "stable": {
+    "raw_med": 3012.0,
+    "dark_med": 12.0,
+    "net": 3000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "dose_meter": {
+    "raw_med": 1012.0,
+    "dark_med": 12.0,
+    "net": 1000.0,
+    "all9": true,
+    "mask_n": 9
+   },
+   "elapsed_meter": {
+    "raw_med": 1212.0,
+    "dark_med": 12.0,
+    "net": 1200.0,
+    "all9": true,
+    "mask_n": 9
+   }
+  }
+ }
+}
