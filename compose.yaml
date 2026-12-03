@@ -1,0 +1,16 @@
+name: photondecay-248
+services:
+  workbench:
+    build: .
+    image: photondecay:248
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${PHOTONDECAY_HOST_PORT:-20648}:8080"
+    environment:
+      PHOTONDECAY_DATA: /data
+      OPENBLAS_NUM_THREADS: '1'
+    volumes:
+      - detector-revision:/data
+volumes:
+  detector-revision:
