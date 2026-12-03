@@ -1,0 +1,504 @@
+{
+ "r1": {
+  "n_pairs": 16,
+  "pairs": [
+   {
+    "visit": 1,
+    "trigger_serial": 1,
+    "fast": {
+     "tau_ns": 0.33193146645134486,
+     "amplitude": 18374.365530341947,
+     "background_per_tick": 4.028846151858948
+    },
+    "slow": {
+     "tau_ns": 4.208626656721428,
+     "amplitude": 13001.52646575403,
+     "background_per_tick": 10.586921504525932
+    },
+    "diff_ns": 3.876695190270083
+   },
+   {
+    "visit": 2,
+    "trigger_serial": 2,
+    "fast": {
+     "tau_ns": 0.3402027168983709,
+     "amplitude": 18399.143133949456,
+     "background_per_tick": 4.117521363573125
+    },
+    "slow": {
+     "tau_ns": 4.2031777166393365,
+     "amplitude": 13004.467786888314,
+     "background_per_tick": 10.040317313951357
+    },
+    "diff_ns": 3.8629749997409655
+   },
+   {
+    "visit": 3,
+    "trigger_serial": 3,
+    "fast": {
+     "tau_ns": 0.34927350729103035,
+     "amplitude": 18360.366841641764,
+     "background_per_tick": 3.880341872296975
+    },
+    "slow": {
+     "tau_ns": 4.213540576095676,
+     "amplitude": 12986.959239509866,
+     "background_per_tick": 10.496648640046573
+    },
+    "diff_ns": 3.864267068804646
+   },
+   {
+    "visit": 4,
+    "trigger_serial": 4,
+    "fast": {
+     "tau_ns": 0.3665124058115441,
+     "amplitude": 18204.537045048186,
+     "background_per_tick": 4.050213647131048
+    },
+    "slow": {
+     "tau_ns": 4.256514249554202,
+     "amplitude": 12995.679949392992,
+     "background_per_tick": 10.659251309570672
+    },
+    "diff_ns": 3.8900018437426582
+   },
+   {
+    "visit": 5,
+    "trigger_serial": 5,
+    "fast": {
+     "tau_ns": 0.3739248409732777,
+     "amplitude": 18310.237792223754,
+     "background_per_tick": 4.036324739511304
+    },
+    "slow": {
+     "tau_ns": 4.254992793135674,
+     "amplitude": 13014.32351614804,
+     "background_per_tick": 10.383090064662582
+    },
+    "diff_ns": 3.8810679521623963
+   },
+   {
+    "visit": 6,
+    "trigger_serial": 6,
+    "fast": {
+     "tau_ns": 0.39162943620055335,
+     "amplitude": 18147.98453627571,
+     "background_per_tick": 4.007478489035854
+    },
+    "slow": {
+     "tau_ns": 4.27134599868527,
+     "amplitude": 13012.342285622637,
+     "background_per_tick": 10.292534111414367
+    },
+    "diff_ns": 3.8797165624847163
+   },
+   {
+    "visit": 7,
+    "trigger_serial": 7,
+    "fast": {
+     "tau_ns": 0.3998280660914102,
+     "amplitude": 18148.360471146665,
+     "background_per_tick": 3.9594014756100266
+    },
+    "slow": {
+     "tau_ns": 4.311712671525312,
+     "amplitude": 13050.22157948453,
+     "background_per_tick": 10.13818175147644
+    },
+    "diff_ns": 3.911884605433902
+   },
+   {
+    "visit": 8,
+    "trigger_serial": 8,
+    "fast": {
+     "tau_ns": 0.4255406076843672,
+     "amplitude": 18023.39608088665,
+     "background_per_tick": 4.0010674264166095
+    },
+    "slow": {
+     "tau_ns": 4.314759967307218,
+     "amplitude": 13045.495749746719,
+     "background_per_tick": 10.147932202723789
+    },
+    "diff_ns": 3.889219359622851
+   },
+   {
+    "visit": 9,
+    "trigger_serial": 9,
+    "fast": {
+     "tau_ns": 0.5869750033900096,
+     "amplitude": 17453.793091069274,
+     "background_per_tick": 4.107538503207142
+    },
+    "slow": {
+     "tau_ns": 4.528719349657523,
+     "amplitude": 13135.394015147662,
+     "background_per_tick": 10.081394020495239
+    },
+    "diff_ns": 3.9417443462675132
+   },
+   {
+    "visit": 10,
+    "trigger_serial": 10,
+    "fast": {
+     "tau_ns": 0.609897055205594,
+     "amplitude": 17373.056866346822,
+     "background_per_tick": 4.019639939365304
+    },
+    "slow": {
+     "tau_ns": 4.553761680076034,
+     "amplitude": 13115.881938800552,
+     "background_per_tick": 10.26921608910685
+    },
+    "diff_ns": 3.9438646248704403
+   },
+   {
+    "visit": 11,
+    "trigger_serial": 11,
+    "fast": {
+     "tau_ns": 0.6179002199028898,
+     "amplitude": 17402.08339500527,
+     "background_per_tick": 3.9756931621946436
+    },
+    "slow": {
+     "tau_ns": 4.560597473286004,
+     "amplitude": 13120.627767104437,
+     "background_per_tick": 9.97770008020888
+    },
+    "diff_ns": 3.942697253383114
+   },
+   {
+    "visit": 12,
+    "trigger_serial": 12,
+    "fast": {
+     "tau_ns": 0.6322720573360721,
+     "amplitude": 17381.986567550466,
+     "background_per_tick": 4.02665415875785
+    },
+    "slow": {
+     "tau_ns": 4.576068751144675,
+     "amplitude": 13116.861267633618,
+     "background_per_tick": 10.341158635188759
+    },
+    "diff_ns": 3.9437966938086024
+   },
+   {
+    "visit": 13,
+    "trigger_serial": 13,
+    "fast": {
+     "tau_ns": 0.6408554783955367,
+     "amplitude": 17308.243286045115,
+     "background_per_tick": 4.050991696262498
+    },
+    "slow": {
+     "tau_ns": 4.612474086224077,
+     "amplitude": 13166.001735441843,
+     "background_per_tick": 10.137578311100059
+    },
+    "diff_ns": 3.9716186078285407
+   },
+   {
+    "visit": 14,
+    "trigger_serial": 14,
+    "fast": {
+     "tau_ns": 0.6539438607365988,
+     "amplitude": 17343.642220856163,
+     "background_per_tick": 3.9672045835238494
+    },
+    "slow": {
+     "tau_ns": 4.600841709079884,
+     "amplitude": 13152.467894750695,
+     "background_per_tick": 10.165911872151971
+    },
+    "diff_ns": 3.946897848343285
+   },
+   {
+    "visit": 15,
+    "trigger_serial": 15,
+    "fast": {
+     "tau_ns": 0.6633258517405818,
+     "amplitude": 17272.9625808207,
+     "background_per_tick": 4.013825359916123
+    },
+    "slow": {
+     "tau_ns": 4.639212150007326,
+     "amplitude": 13192.534750318591,
+     "background_per_tick": 10.13317199372914
+    },
+    "diff_ns": 3.9758862982667447
+   },
+   {
+    "visit": 16,
+    "trigger_serial": 16,
+    "fast": {
+     "tau_ns": 0.6718407176880525,
+     "amplitude": 17168.52531763696,
+     "background_per_tick": 4.023036478342605
+    },
+    "slow": {
+     "tau_ns": 4.637811415132742,
+     "amplitude": 13184.159997419405,
+     "background_per_tick": 9.976800580272547
+    },
+    "diff_ns": 3.965970697444689
+   }
+  ],
+  "mean_diff_ns": 3.918018997029697,
+  "sample_sd_ns": 0.03997543121440082,
+  "se_of_mean_ns": 0.009993857803600206,
+  "lower_bound_ns": 3.8984310357346406,
+  "card_lower_bound_ns": 3.885,
+  "passes": true
+ },
+ "r2": {
+  "n_pairs": 16,
+  "pairs": [
+   {
+    "visit": 1,
+    "trigger_serial": 1,
+    "fast": {
+     "tau_ns": 0.33154664917852616,
+     "amplitude": 18437.312723402432,
+     "background_per_tick": 4.127136750207105
+    },
+    "slow": {
+     "tau_ns": 4.625250964788602,
+     "amplitude": 13171.547997542173,
+     "background_per_tick": 9.596148754547839
+    },
+    "diff_ns": 4.293704315610076
+   },
+   {
+    "visit": 2,
+    "trigger_serial": 2,
+    "fast": {
+     "tau_ns": 0.3407396147674526,
+     "amplitude": 18366.46169293233,
+     "background_per_tick": 3.9348290557137307
+    },
+    "slow": {
+     "tau_ns": 4.605710032260701,
+     "amplitude": 13129.949624688836,
+     "background_per_tick": 10.120376934791558
+    },
+    "diff_ns": 4.264970417493249
+   },
+   {
+    "visit": 3,
+    "trigger_serial": 3,
+    "fast": {
+     "tau_ns": 0.349146926657526,
+     "amplitude": 18286.877142620688,
+     "background_per_tick": 4.080128197193609
+    },
+    "slow": {
+     "tau_ns": 4.625060350485226,
+     "amplitude": 13148.020004741238,
+     "background_per_tick": 10.266641781656103
+    },
+    "diff_ns": 4.2759134238277
+   },
+   {
+    "visit": 4,
+    "trigger_serial": 4,
+    "fast": {
+     "tau_ns": 0.3655498264309942,
+     "amplitude": 18357.28677432984,
+     "background_per_tick": 3.9433760418985653
+    },
+    "slow": {
+     "tau_ns": 4.592989281110105,
+     "amplitude": 13140.813310086527,
+     "background_per_tick": 9.91970317319609
+    },
+    "diff_ns": 4.227439454679111
+   },
+   {
+    "visit": 5,
+    "trigger_serial": 5,
+    "fast": {
+     "tau_ns": 0.37434861177812695,
+     "amplitude": 18254.06835442888,
+     "background_per_tick": 4.050213627209431
+    },
+    "slow": {
+     "tau_ns": 4.581936478093445,
+     "amplitude": 13130.376437108465,
+     "background_per_tick": 10.167536259741356
+    },
+    "diff_ns": 4.2075878663153174
+   },
+   {
+    "visit": 6,
+    "trigger_serial": 6,
+    "fast": {
+     "tau_ns": 0.39124778695288187,
+     "amplitude": 18199.882154344432,
+     "background_per_tick": 4.084401568864844
+    },
+    "slow": {
+     "tau_ns": 4.580471747254572,
+     "amplitude": 13142.102565333005,
+     "background_per_tick": 9.915850451060685
+    },
+    "diff_ns": 4.189223960301691
+   },
+   {
+    "visit": 7,
+    "trigger_serial": 7,
+    "fast": {
+     "tau_ns": 0.4007013584740118,
+     "amplitude": 18119.660979810116,
+     "background_per_tick": 4.0384612928844446
+    },
+    "slow": {
+     "tau_ns": 4.542814825623319,
+     "amplitude": 13133.921312932947,
+     "background_per_tick": 9.932713866637824
+    },
+    "diff_ns": 4.142113467149307
+   },
+   {
+    "visit": 8,
+    "trigger_serial": 8,
+    "fast": {
+     "tau_ns": 0.42511451822658386,
+     "amplitude": 18030.924799740573,
+     "background_per_tick": 4.011751207385095
+    },
+    "slow": {
+     "tau_ns": 4.5337973976099235,
+     "amplitude": 13149.188319273751,
+     "background_per_tick": 9.972472102457838
+    },
+    "diff_ns": 4.108682879383339
+   },
+   {
+    "visit": 9,
+    "trigger_serial": 9,
+    "fast": {
+     "tau_ns": 0.5862804072607108,
+     "amplitude": 17446.986235403987,
+     "background_per_tick": 4.015665086180172
+    },
+    "slow": {
+     "tau_ns": 4.310341482892511,
+     "amplitude": 13012.831073422649,
+     "background_per_tick": 10.556022743782002
+    },
+    "diff_ns": 3.7240610756318
+   },
+   {
+    "visit": 10,
+    "trigger_serial": 10,
+    "fast": {
+     "tau_ns": 0.6098304551840326,
+     "amplitude": 17406.617885638807,
+     "background_per_tick": 4.116862005026951
+    },
+    "slow": {
+     "tau_ns": 4.285563488728981,
+     "amplitude": 13015.67087261157,
+     "background_per_tick": 10.318435162916836
+    },
+    "diff_ns": 3.6757330335449483
+   },
+   {
+    "visit": 11,
+    "trigger_serial": 11,
+    "fast": {
+     "tau_ns": 0.6165120317355024,
+     "amplitude": 17479.86323347246,
+     "background_per_tick": 4.0099041805041535
+    },
+    "slow": {
+     "tau_ns": 4.269614834821196,
+     "amplitude": 12997.92683919252,
+     "background_per_tick": 10.643694634599472
+    },
+    "diff_ns": 3.6531028030856936
+   },
+   {
+    "visit": 12,
+    "trigger_serial": 12,
+    "fast": {
+     "tau_ns": 0.6331871453236899,
+     "amplitude": 17316.76236935942,
+     "background_per_tick": 4.057617614363009
+    },
+    "slow": {
+     "tau_ns": 4.274895757592594,
+     "amplitude": 13044.124706526258,
+     "background_per_tick": 10.4899301497958
+    },
+    "diff_ns": 3.641708612268904
+   },
+   {
+    "visit": 13,
+    "trigger_serial": 13,
+    "fast": {
+     "tau_ns": 0.6386676887683733,
+     "amplitude": 17398.199285463255,
+     "background_per_tick": 4.001904706065244
+    },
+    "slow": {
+     "tau_ns": 4.246533120820027,
+     "amplitude": 13028.238015588682,
+     "background_per_tick": 10.552828418340047
+    },
+    "diff_ns": 3.607865432051654
+   },
+   {
+    "visit": 14,
+    "trigger_serial": 14,
+    "fast": {
+     "tau_ns": 0.6578067718138672,
+     "amplitude": 17212.822989106517,
+     "background_per_tick": 3.992705234699076
+    },
+    "slow": {
+     "tau_ns": 4.2344015026417825,
+     "amplitude": 13029.964674406365,
+     "background_per_tick": 10.595211914018945
+    },
+    "diff_ns": 3.5765947308279156
+   },
+   {
+    "visit": 15,
+    "trigger_serial": 15,
+    "fast": {
+     "tau_ns": 0.6649415644787291,
+     "amplitude": 17139.319865889825,
+     "background_per_tick": 4.0169732044783455
+    },
+    "slow": {
+     "tau_ns": 4.21772682322019,
+     "amplitude": 13024.60074574292,
+     "background_per_tick": 10.437011529970446
+    },
+    "diff_ns": 3.5527852587414603
+   },
+   {
+    "visit": 16,
+    "trigger_serial": 16,
+    "fast": {
+     "tau_ns": 0.6723238897829193,
+     "amplitude": 17175.519463376604,
+     "background_per_tick": 4.05185607581725
+    },
+    "slow": {
+     "tau_ns": 4.215082206864578,
+     "amplitude": 12995.267317046977,
+     "background_per_tick": 10.49678594081289
+    },
+    "diff_ns": 3.5427583170816583
+   }
+  ],
+  "mean_diff_ns": 3.917765315499614,
+  "sample_sd_ns": 0.3118919336355429,
+  "se_of_mean_ns": 0.07797298340888573,
+  "lower_bound_ns": 3.764938268018198,
+  "card_lower_bound_ns": 3.885,
+  "passes": false
+ }
+}
